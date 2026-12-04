@@ -11,6 +11,7 @@ velocity = [np.random.rayleigh(scale=np.sqrt(k_B * 1)),np.random.rayleigh(scale=
 T_cold = 1
 T_hot = 1
 
+
 velocities = np.zeros((n_sampled_collisions,2))
 for collision_i in range(n_sampled_collisions):
     position, velocity = run_collision_simulation(alpha= alpha,
