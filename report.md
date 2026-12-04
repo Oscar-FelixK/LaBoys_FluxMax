@@ -128,3 +128,6 @@ $$
 The expected limits are $\gamma(0)=0$ for purely specular reflection and $\gamma(1)=1/2$ for purely thermal reflection. Intermediate values describe the transition between these regimes.
 
 The figures are linked to the output filenames of the scripts. The statements above describe theoretical expectations; measured agreement and fitted numerical values should be added after reviewing the generated figures and CSV files.
+
+## AI Declaration
+Differnet large language models were used to help produce the code. Notably Claude wrote the script for the collision normal and Copilot assisted with creating the code for Task 3 and 4.
