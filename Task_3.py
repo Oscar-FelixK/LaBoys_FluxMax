@@ -86,19 +86,22 @@ def theoretical_speed_ratio(alpha_values, temperature_cold,
     #Evaluate the theoretical mean-speed ratio.
     temperature_ratio_sqrt = np.sqrt(temperature_cold / temperature_hot)
     c_t = 2.0 * np.pi / hole_diameter - 1.0
-    
-
-    # Mean cosine of a uniform 2D half-space direction is 2/pi.
-    mean_cosine = 2.0 / np.pi
 
     ratios = np.empty_like(alpha_values, dtype=float)
     for index, alpha in enumerate(alpha_values):
         if alpha == 0:
             # Limit alpha -> 0: the alpha^-1 terms dominate.
-            ratios[index] = 1.0 + temperature_ratio_sqrt
+            ratios[index] = 1.0
         else:
             inverse_alpha = 1.0 / alpha
-            ratios[index] = (inverse_alpha+(c_t+inverse_alpha)*temperature_ratio_sqrt)/(c_t + inverse_alpha + mean_cosine * temperature_ratio_sqrt)
+            ratios[index] = (
+                inverse_alpha
+                + (c_t + inverse_alpha) * temperature_ratio_sqrt
+            ) / (
+                c_t
+                + inverse_alpha
+                + inverse_alpha * temperature_ratio_sqrt
+            )
 
     return ratios
 
