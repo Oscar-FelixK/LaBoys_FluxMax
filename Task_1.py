@@ -17,7 +17,7 @@ def specular_reflection(surface_normal, inital_velocity):
 #print(specular_reflection(np.array([[1, 1]]),np.array([[-2, 0]])))
 #print(thermal_relfection(np.array([[1, 1]]), 1, 1))
 if __name__ == "__main__":
-    sample_size = 10000
+    sample_size = 100000
     surface_temperature = 1
     k_B = 1
     end_velocites = np.zeros((sample_size, 2))

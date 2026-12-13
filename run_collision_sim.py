@@ -11,7 +11,7 @@ def run_collision_simulation(alpha, hole_length, position, velocity, T_cold, T_h
         if new_pos[0] >= 0: # if x positive, must be in the hot urn
             new_velocity = thermal_relfection(collision_normal, T_hot, k_B)
         else: #if not, its in the cold one
-            new_velocity = thermal_relfection(collision_normal, T_colt particles start at the center of the sd, k_B)
+            new_velocity = thermal_relfection(collision_normal, T_cold, k_B)
     else: # probabilty is 1- alpha that its specular
         new_velocity = specular_reflection(collision_normal, velocity)
     return new_pos, new_velocity
